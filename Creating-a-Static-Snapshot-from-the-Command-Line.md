@@ -15,4 +15,10 @@ curl -F "file=@source.html" -F "shortName=dahut" -F specStatus="ED" \
      -F "publishDate=2020-02-21" https://labs.w3.org/spec-generator/ > index.html
 ```
 
+If your respec document is composed of multiples files (html, js, etc), you can submit a tarball of all the files (see [Echidna's wiki on how to create the tarball](https://github.com/w3c/echidna/wiki/Preparing-your-document#tar-file)). The main file should be named 'index.html' and all the other resources should be relative to that file. As above, you can use the following command to send the tarball.
+```bash
+curl -F "file=@source.tar" https://labs.w3.org/spec-generator/ > index.html
+```
+
+
 See also [respecDocWriter](https://github.com/w3c/respec/blob/develop/tools/respecDocWriter.js) tool.
