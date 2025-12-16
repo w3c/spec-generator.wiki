@@ -6,12 +6,12 @@ Most existing scripts that rely upon spec-generator for ReSpec documents only ne
 
 For example, if the old command were:
 ```sh
-curl -F "file=@source.html" https://labs.w3.org/spec-generator/ > index.html
+curl -F "file=@source.html" -F type=respec https://labs.w3.org/spec-generator/ > index.html
 ```
 
 Then the new command would be:
 ```sh
-curl -F "file=@source.html" https://www.w3.org/publications/spec-generator/ > index.html
+curl -F "file=@source.html" -F type=respec https://www.w3.org/publications/spec-generator/ > index.html
 ```
 
 Or, if the old command were:
@@ -30,12 +30,12 @@ The only case where additional effort is required is if specific `respecConfig` 
 
 For example, if the old command were:
 ```sh
-curl -F "file=@source.html" -F specStatus=ED -F publishDate=2025-12-16 \
+curl -F "file=@source.html" -F type=respec -F specStatus=ED -F publishDate=2025-12-16 \
      https://labs.w3.org/spec-generator/ > index.html
 ```
 
 Then the new command would be:
 ```sh
-curl -F "file=@source.html" -F md-specStatus=ED -F md-publishDate=2025-12-16 \
+curl -F "file=@source.html" -F type=respec -F md-specStatus=ED -F md-publishDate=2025-12-16 \
      https://www.w3.org/publications/spec-generator/ > index.html
 ```
