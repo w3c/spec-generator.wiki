@@ -1,4 +1,4 @@
-To produce static output for your spec source from the command line, you can use a command-line HTTP client such as `wget` or `curl` and POST your ReSpec source document to the W3C https://labs.w3.org/spec-generator/ spec-generator service as a file upload; for example:
+To produce static output for your spec source from the command line, you can use a command-line HTTP client such as `wget` or `curl` and POST your ReSpec source document to the W3C https://www.w3.org/publications/spec-generator/ spec-generator service as a file upload; for example:
 
 ```bash
 curl -F "file=@source.html" -F type=respec https://www.w3.org/publications/spec-generator/ > index.html
