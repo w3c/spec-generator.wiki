@@ -17,13 +17,13 @@ Authors of Bikeshed documents may be familiar with the "CSS Spec Preprocessor" p
 
 ## HTTP API
 
-| CSS Spec Preprocessor parameter | spec-generator equivalent                    |
-| ------------------------------- | -------------------------------------------- |
-| `url`                           | `url` (no change)                            |
-| `file`                          | `file` (no change)                           |
-| `input=spec`, `input=issues`    | `type=bikeshed-spec`, `type=bikeshed-issues` |
-| `output=html`, `output=err`     | `output=html`, `output=messages`             |
-| `die-on`                        | `die-on` (no change)                         |
-| `force`                         | `die-on=nothing`                             |
-| `md-{key}`                      | `md-{key}` (no change)                       |
-| `time`                          | `md-date`                                    |
+| CSS Spec Preprocessor parameter | spec-generator equivalent                         |
+| ------------------------------- | ------------------------------------------------- |
+| `url`                           | `url` (no change)                                 |
+| `file`                          | `file` (no change)                                |
+| `input=spec`, `input=issues`    | `type=bikeshed-spec`, `type=bikeshed-issues-list` |
+| `output=html`, `output=err`     | `output=html`, `output=messages`.                 |
+| `die-on`                        | `die-on` (no change)                              |
+| `force`                         | `die-on=nothing`                                  |
+| `md-{key}`                      | `md-{key}` (no change)                            |
+| `time`                          | `md-date`                                         |
