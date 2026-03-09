@@ -1,6 +1,6 @@
 spec-generator 3.0 now supports processing Bikeshed documents and issues lists in addition to ReSpec documents.
 
-Authors of Bikeshed documents may be familiar with the "CSS Spec Preprocessor" page at https://api.csswg.org/bikeshed/. spec-generator 3.0 is functionally equivalent, but the UI and HTTP parameters sometimes differ. The tables below enumerate features found in the CSS Spec Preprocessor page, and note their equivalents in spec-generator.
+Authors of Bikeshed documents may be familiar with the legacy "CSS Spec Preprocessor" page previously available at https://api.csswg.org/bikeshed/. spec-generator 3.0 is functionally equivalent, but the UI and HTTP parameters sometimes differ. The tables below enumerate features found in the "CSS Spec Preprocessor" page, and note their equivalents in spec-generator.
 
 ## UI Elements
 
